@@ -1,0 +1,33 @@
+{
+    "report_generated": "2026-12-17T13:21:45.848045",
+    "overall_status": "HEALTHY",
+    "total_apis": 3,
+    "healthy_apis": 3,
+    "failed_apis": 0,
+    "api_results": [
+        {
+            "service": "posts_api",
+            "url": "https://jsonplaceholder.typicode.com/posts/1",
+            "status": "HEALTHY",
+            "http_code": 200,
+            "response_time_ms": 1147.0,
+            "checked_at": "2026-12-17T13:21:42.329720"
+        },
+        {
+            "service": "users_api",
+            "url": "https://jsonplaceholder.typicode.com/users/1",
+            "status": "HEALTHY",
+            "http_code": 200,
+            "response_time_ms": 1186.43,
+            "checked_at": "2026-12-17T13:21:43.477750"
+        },
+        {
+            "service": "comments_api",
+            "url": "https://jsonplaceholder.typicode.com/comments/1",
+            "status": "HEALTHY",
+            "http_code": 200,
+            "response_time_ms": 1181.64,
+            "checked_at": "2026-12-17T13:21:44.665621"
+        }
+    ]
+}
