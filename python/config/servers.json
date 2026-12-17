@@ -1,0 +1,28 @@
+
+{
+    "environment": "development",
+    "region": "ap-south-1",
+    "servers": [
+        {
+            "name": "web-server-01",
+            "cpu": 4,
+            "memory": 8,
+            "cpu_usage": 65,
+            "status": "running"
+        },
+        {
+            "name": "database-server-01",
+            "cpu": 8,
+            "memory": 16,
+            "cpu_usage": 92,
+            "status": "running"
+        },
+        {
+            "name": "ai-server-01",
+            "cpu": 16,
+            "memory": 32,
+            "cpu_usage": 30,
+            "status": "stopped"
+        }
+    ]
+}
