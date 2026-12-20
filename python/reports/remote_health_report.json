@@ -1,0 +1,24 @@
+{
+    "server": "127.0.0.1",
+    "username": "thesusujith",
+    "timestamp": "2026-12-20T12:08:48.105095",
+    "connection": "SUCCESS",
+    "health_data": {
+        "hostname": "SujithKumarS",
+        "operating_system": "Linux SujithKumarS 6.6.87.2-microsoft-standard-WSL2 #1 SMP PREEMPT_DYNAMIC Thu Jun  5 18:30:46 UTC 2025 x86_64 GNU/Linux",
+        "uptime": "06:38:49 up 36 min,  2 users,  load average: 0.00, 0.01, 0.00",
+        "cpu": {
+            "usage_percent": 0.8,
+            "status": "NORMAL"
+        },
+        "ram": {
+            "usage_percent": 7.61,
+            "status": "NORMAL"
+        },
+        "disk": {
+            "usage_percent": 1.0,
+            "status": "NORMAL"
+        }
+    },
+    "overall_status": "HEALTHY"
+}

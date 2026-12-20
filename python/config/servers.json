@@ -1,28 +1,28 @@
 
+
 {
-    "environment": "development",
-    "region": "ap-south-1",
     "servers": [
         {
-            "name": "web-server-01",
-            "cpu": 4,
-            "memory": 8,
-            "cpu_usage": 65,
-            "status": "running"
+            "server_id": "ubuntu-server-01",
+            "server_name": "Ubuntu WSL Server",
+            "host": "127.0.0.1",
+            "port": 22,
+            "username": "thesusujith",
+            "key_path": "C:\\Users\\thesu\\.ssh\\id_ed25519",
+            "environment": "development",
+            "region": "local",
+            "enabled": true
         },
         {
-            "name": "database-server-01",
-            "cpu": 8,
-            "memory": 16,
-            "cpu_usage": 92,
-            "status": "running"
-        },
-        {
-            "name": "ai-server-01",
-            "cpu": 16,
-            "memory": 32,
-            "cpu_usage": 30,
-            "status": "stopped"
+            "server_id": "test-server-02",
+            "server_name": "Unavailable Test Server",
+            "host": "127.0.0.1",
+            "port": 2222,
+            "username": "thesusujith",
+            "key_path": "C:\\Users\\thesu\\.ssh\\id_ed25519",
+            "environment": "testing",
+            "region": "local",
+            "enabled": true
         }
     ]
 }

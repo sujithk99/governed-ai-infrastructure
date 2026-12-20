@@ -1,0 +1,21 @@
+INFRASTRUCTURE REPORT
+=====================
+
+Environment: development
+Region: ap-south-1
+
+Server: web-server-01
+CPU: 4
+Memory: 8 GB
+Status: running
+---------------------
+Server: database-server-01
+CPU: 8
+Memory: 16 GB
+Status: running
+---------------------
+Server: ai-server-01
+CPU: 16
+Memory: 32 GB
+Status: stopped
+---------------------

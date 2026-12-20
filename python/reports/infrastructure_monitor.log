@@ -1,0 +1,14 @@
+2026-12-17 12:31:55,778 - INFO - Infrastructure monitoring started
+2026-12-17 12:31:56,787 - INFO - CPU usage normal: 13.5%
+2026-12-17 12:31:56,788 - WARNING - High RAM usage: 86.7%
+2026-12-17 12:31:56,790 - CRITICAL - Critical disk usage: 91.0%
+2026-12-17 12:31:56,790 - INFO - Infrastructure monitoring completed
+2026-12-17 12:34:56,925 - INFO - CPU normal: 18.0%
+2026-12-17 12:34:56,925 - WARNING - WARNING RAM: 85.1%
+2026-12-17 12:34:56,926 - CRITICAL - CRITICAL Disk: 91.0%
+2026-12-17 12:34:56,926 - INFO - Monitoring cycle completed
+2026-12-17 12:35:27,930 - INFO - CPU normal: 6.0%
+2026-12-17 12:35:27,932 - WARNING - WARNING RAM: 85.2%
+2026-12-17 12:35:27,933 - CRITICAL - CRITICAL Disk: 91.0%
+2026-12-17 12:35:27,933 - INFO - Monitoring cycle completed
+2026-12-17 12:35:53,889 - INFO - Monitoring stopped by user
