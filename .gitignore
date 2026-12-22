@@ -1,4 +1,19 @@
-.venv/
+# Terraform
+**/.terraform/
+*.tfstate
+*.tfstate.*
+*.tfplan
+
+# Python
 __pycache__/
 *.pyc
-python/logs/
+.venv/
+
+# Secrets
+.env
+*.pem
+*.key
+
+# Generated reports and backups
+python/reports/
+python/backups/
