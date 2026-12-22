@@ -1,0 +1,20 @@
+{
+    "environment": "development",
+    "max_retries": 2,
+    "retry_delay_seconds": 3,
+    "command_timeout_seconds": 15,
+    "services": [
+        {
+            "name": "cron",
+            "enabled": true,
+            "criticality": "high",
+            "auto_remediate": true
+        },
+        {
+            "name": "ssh",
+            "enabled": true,
+            "criticality": "critical",
+            "auto_remediate": false
+        }
+    ]
+}

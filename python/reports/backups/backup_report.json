@@ -1,0 +1,14 @@
+{
+    "timestamp": "20261221_133447",
+    "server": "127.0.0.1",
+    "username": "thesusujith",
+    "backup_status": "SUCCESS",
+    "backup_file": "C:\\Users\\thesu\\Documents\\governed-ai-infrastructure\\python\\backups\\infrastructure_backup_20261221_133447.tar.gz",
+    "backup_size_bytes": 2752,
+    "files_backed_up": [
+        "etc/hostname",
+        "etc/hosts",
+        "etc/crontab",
+        "etc/ssh/sshd_config"
+    ]
+}

@@ -1,0 +1,8 @@
+GOVERNED AI INFRASTRUCTURE LAB
+
+Environment: Development
+Platform: Windows
+Automation: Terraform
+Controller: Python
+
+Status: PROVISIONED

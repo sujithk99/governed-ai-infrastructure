@@ -1,0 +1,40 @@
+{
+    "timestamp": "2026-12-21T13:31:00.811455+00:00",
+    "environment": "development",
+    "agent": "infrastructure-decision-agent",
+    "resource_analysis": [
+        {
+            "resource": "cpu",
+            "usage_percent": 92.0,
+            "status": "CRITICAL",
+            "recommendation": "Investigate high cpu utilization"
+        },
+        {
+            "resource": "ram",
+            "usage_percent": 88.0,
+            "status": "WARNING",
+            "recommendation": "Investigate elevated ram utilization"
+        },
+        {
+            "resource": "disk",
+            "usage_percent": 97.0,
+            "status": "CRITICAL",
+            "recommendation": "Investigate high disk utilization"
+        }
+    ],
+    "service_analysis": [
+        {
+            "service": "cron",
+            "status": "UNHEALTHY",
+            "recommendation": "Request service restart",
+            "authorization": "APPROVED_BY_POLICY",
+            "reason": "Remediation permitted by policy"
+        },
+        {
+            "service": "ssh",
+            "status": "HEALTHY",
+            "recommendation": "No action required",
+            "authorization": "NOT_REQUIRED"
+        }
+    ]
+}
